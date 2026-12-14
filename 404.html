@@ -1,28 +1,39 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#1B14F2" />
+    <meta charset="utf-8" />
+    <title>Research Connect+</title>
+    <meta name="theme-color" content="#FFFFFF" />
     <meta
       name="description"
-      content="Research Connect+ — Search, Discover, Access. A sample MVP for licensed study materials and opportunities for secondary and university students in Cameroon."
+      content="Research Connect+ helps Cameroon secondary students revise for GCE O Level, GCE A Level, BEPC, Probatoire and the Baccalauréat. Past papers stay in the app. Search · Discover · Access."
     />
-    <meta name="robots" content="noindex" />
-    <link rel="icon" type="image/png" href="/research-connect-plus/favicon-32.png" />
-    <link rel="apple-touch-icon" href="/research-connect-plus/apple-touch-icon.png" />
-    <title>Research Connect+</title>
+    <meta property="og:title" content="Research Connect+" />
+    <meta
+      property="og:description"
+      content="Épreuves, corrigés et opportunités pour le secondaire au Cameroun : GCE O Level, GCE A Level, BEPC, Probatoire, Baccalauréat."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://barryllorent-ship.github.io/research-connect-plus/brand/bot.png" />
+    <meta property="og:image:alt" content="Research Connect+ bot" />
+    <link rel="icon" href="/research-connect-plus/favicon-32.png" />
     <script>
-      try {
-        var prefs = JSON.parse(localStorage.getItem("rc.prefs") || "{}");
-        if (prefs.theme === "dark") document.documentElement.dataset.theme = "dark";
-        if (prefs.lang === "fr") document.documentElement.lang = "fr";
-      } catch (e) {}
+      // Project-page SPA fallback. GitHub Pages serves this file for unknown paths.
+      // It immediately loads index.html (HTTP 200) and carries the deep link in the query.
+      var pathSegmentsToKeep = 1;
+      var l = window.location;
+      l.replace(
+        l.protocol +
+          "//" +
+          l.hostname +
+          (l.port ? ":" + l.port : "") +
+          l.pathname.split("/").slice(0, 1 + pathSegmentsToKeep).join("/") +
+          "/?/" +
+          l.pathname.slice(1).split("/").slice(pathSegmentsToKeep).join("/").replace(/&/g, "~and~") +
+          (l.search ? "&" + l.search.slice(1).replace(/&/g, "~and~") : "") +
+          l.hash,
+      );
     </script>
-    <script type="module" crossorigin src="/research-connect-plus/assets/index-BAjF5V4X.js"></script>
-    <link rel="stylesheet" crossorigin href="/research-connect-plus/assets/index-n7OfS35G.css">
   </head>
-  <body>
-    <div id="root"></div>
-  </body>
+  <body></body>
 </html>

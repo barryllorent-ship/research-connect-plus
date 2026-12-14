@@ -3,23 +3,52 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#1B14F2" />
+    <title>Research Connect+</title>
+    <meta name="theme-color" content="#FFFFFF" />
     <meta
       name="description"
-      content="Research Connect+ — Search, Discover, Access. A sample MVP for licensed study materials and opportunities for secondary and university students in Cameroon."
+      content="Research Connect+ helps Cameroon secondary students revise for GCE O Level, GCE A Level, BEPC, Probatoire and the Baccalauréat. Past papers stay in the app. Search · Discover · Access."
     />
-    <meta name="robots" content="noindex" />
+    <meta property="og:title" content="Research Connect+" />
+    <meta
+      property="og:description"
+      content="Épreuves, corrigés et opportunités pour le secondaire au Cameroun : GCE O Level, GCE A Level, BEPC, Probatoire, Baccalauréat."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_CM" />
+    <meta property="og:locale:alternate" content="fr_CM" />
+    <meta property="og:url" content="https://barryllorent-ship.github.io/research-connect-plus/" />
+    <meta property="og:image" content="https://barryllorent-ship.github.io/research-connect-plus/brand/bot.png" />
+    <meta property="og:image:alt" content="Research Connect+ bot" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Research Connect+" />
+    <meta name="twitter:description" content="Past papers for GCE O Level, GCE A Level, BEPC, Probatoire and the Baccalauréat." />
+    <meta name="twitter:image" content="https://barryllorent-ship.github.io/research-connect-plus/brand/bot.png" />
     <link rel="icon" type="image/png" href="/research-connect-plus/favicon-32.png" />
     <link rel="apple-touch-icon" href="/research-connect-plus/apple-touch-icon.png" />
-    <title>Research Connect+</title>
     <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(null, "", l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
       try {
         var prefs = JSON.parse(localStorage.getItem("rc.prefs") || "{}");
-        if (prefs.theme === "dark") document.documentElement.dataset.theme = "dark";
+        if (prefs.theme === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#0B0F17");
+        }
         if (prefs.lang === "fr") document.documentElement.lang = "fr";
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/research-connect-plus/assets/index-BAjF5V4X.js"></script>
+    <script type="module" crossorigin src="/research-connect-plus/assets/index-BfJqeeGq.js"></script>
     <link rel="stylesheet" crossorigin href="/research-connect-plus/assets/index-n7OfS35G.css">
   </head>
   <body>
