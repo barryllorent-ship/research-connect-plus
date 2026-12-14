@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Research Connect+">
+  <style>
+    .disc { fill: #ffffff; }
+    .face, .cap { fill: #0B0F17; }
+    .eye, .knot { fill: #ffffff; }
+    .cap { stroke: #ffffff; stroke-width: 2; stroke-linejoin: round; }
+    .cord { fill: none; stroke: #0EA5E9; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .fringe { fill: #0EA5E9; }
+    @media (prefers-color-scheme: dark) {
+      .cap { fill: #f8fafc; stroke: #0B0F17; }
+      .knot { fill: #0B0F17; }
+    }
+  </style>
+  <circle class="disc" cx="32" cy="42" r="20"/>
+  <circle class="face" cx="32" cy="42" r="13.2"/>
+  <ellipse class="eye" cx="27.2" cy="40.6" rx="2.35" ry="3.7"/>
+  <ellipse class="eye" cx="36.8" cy="40.6" rx="2.35" ry="3.7"/>
+  <polygon class="cap" points="32,5 57,17 32,29 7,17"/>
+  <circle class="knot" cx="32" cy="17" r="2.4"/>
+  <path class="cord" d="M34.6 17 H52.5 V31"/>
+  <circle class="fringe" cx="52.5" cy="32.6" r="2.05"/>
+  <path class="fringe" d="M50 34 h5 l-0.5 7.4 h-4 z"/>
+</svg>
